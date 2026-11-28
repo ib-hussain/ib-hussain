@@ -21,10 +21,14 @@ I’m a quantitative data science student focused on modelling complex systems. 
 
 
 <!-- ## My Tools -->
-<h2 align="center"> My Tools</h2>
+<!-- <h2 align="center"> My Tools</h2> -->
 
 <p align="center">
-  <img style="align:center" src="https://skillicons.dev/icons?i=python,cpp,r,ubuntu,mint,arch,linux,tensorflow,visualstudio,vscode,js,git,mysql,postgres" />
+  <img style="align:center" src="https://skillicons.dev/icons?i=python,cpp,c,r,html,css,js,flask" /><br>
+  <img style="align:center" src="https://skillicons.dev/icons?i=opencv,pytorch,tensorflow" /><br>
+  <img style="align:center" src="https://skillicons.dev/icons?i=aws,azure,supabase,mysql,postgres,sqlite" /><br>
+  <img style="align:center" src="https://skillicons.dev/icons?i=arch,linux,ubuntu,docker,visualstudio,vscode,git" /><br>
+  
   <!-- <img src="pictures/pinecone1.png" alt="Pinecone" width="40" height="40" />
   <img src="pictures/langchain1.png" alt="LangChain" width="40" height="40" />
   <img src="pictures/streamlit1.png" alt="LangChain" width="40" height="40" />
